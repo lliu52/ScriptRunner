@@ -1,0 +1,25 @@
+# .NET
+bin/
+obj/
+artifacts/
+publish/
+TestResults/
+*.user
+*.suo
+.vs/
+.idea/
+.vscode/
+
+# 本机配置与密钥
+push.yml
+chains/
+settings.json
+*.local.json
+secrets/
+.env
+
+# 运行日志与状态
+logs/
+.log/
+*.log
+state/
